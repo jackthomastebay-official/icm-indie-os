@@ -1,0 +1,6 @@
+{
+  "command": "test -s stages/01-validation/output/interview-notes.md && test -s stages/01-validation/output/validation-scorecard.md && grep -q '^Build\\.' stages/01-validation/output/validation-scorecard.md",
+  "exitCode": 0,
+  "outputFile": "output/validation-scorecard.md",
+  "outputSha256": "6d6520d79cf5ba54bca77fb46defe6a8fbbaaf07f9f62bd65b1f340f9ee14974"
+}

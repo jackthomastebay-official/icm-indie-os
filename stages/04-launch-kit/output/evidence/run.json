@@ -1,0 +1,6 @@
+{
+  "command": "test -s stages/04-launch-kit/output/launch-kit.md && grep -q 'Nothing has been posted' stages/04-launch-kit/output/launch-kit.md",
+  "exitCode": 0,
+  "outputFile": "output/launch-kit.md",
+  "outputSha256": "a33939d36fb5f1e01835f00417069db4256f8657611e67da39b0da2dfca8dc00"
+}

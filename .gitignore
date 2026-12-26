@@ -1,0 +1,10 @@
+# Written by icm-verify on each check (receipts and last-check record)
+.icm-verify/
+**/output/RECEIPT.json
+**/output/RECEIPT.md
+**/output/STAGE-RULES.md
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp

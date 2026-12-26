@@ -1,0 +1,6 @@
+{
+  "command": "test -s stages/05-outreach-ops/output/outreach-drafts.md && test -s stages/05-outreach-ops/output/weekly-revenue-scorecard.md && grep -q 'Nothing has been sent' stages/05-outreach-ops/output/outreach-drafts.md",
+  "exitCode": 0,
+  "outputFile": "output/outreach-drafts.md",
+  "outputSha256": "e958fdb82e33b82b106c2f22201bf8c21fdadbfe0816f1d0b5f950ebf2b9d5f2"
+}

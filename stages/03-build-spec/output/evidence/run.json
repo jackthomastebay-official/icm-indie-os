@@ -1,0 +1,6 @@
+{
+  "command": "test -s stages/03-build-spec/output/build-spec.md && grep -q '^- Uptime checks\\.$' stages/03-build-spec/output/build-spec.md",
+  "exitCode": 0,
+  "outputFile": "output/build-spec.md",
+  "outputSha256": "5eeb8e056ea5e0b1f59adf2e24efc94aeac0fd626a25fb5d4b84d9a6244e3443"
+}

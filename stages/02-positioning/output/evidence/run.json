@@ -1,0 +1,6 @@
+{
+  "command": "test -s stages/02-positioning/output/positioning.md && grep -q 'The first version records webhook deliveries' stages/02-positioning/output/positioning.md",
+  "exitCode": 0,
+  "outputFile": "output/positioning.md",
+  "outputSha256": "28dae2a444594eef81008c9cc574aac2e9e624a1468e840394c99176bfd57e0e"
+}
