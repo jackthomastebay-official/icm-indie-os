@@ -1,5 +1,7 @@
 # Indie Ship OS
 
+> **Try it first:** score this workspace or any public GitHub repo in your browser with the free 10-second [ICM Context Checker](https://icm-context-checker.vercel.app), built by [@jvcktebvy](https://x.com/jvcktebvy).
+
 **A layered ICM workspace for AI builders, indie hackers and solopreneurs.**
 
 `icm-indie-os` is a forkable operating system for one person taking a product from "is this a real problem?" to paying customers. It uses Interpretable Context Methodology (ICM): the work is split into five numbered stage folders, and plain Markdown files tell your AI agent where it is, which stage to run, and exactly which files to read.
